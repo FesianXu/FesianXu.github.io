@@ -6,7 +6,7 @@
   <link href="https://fesianxu.github.io/atom.xml" rel="self"/>
   
   <link href="https://fesianxu.github.io/"/>
-  <updated>2026-04-18T15:56:52.402Z</updated>
+  <updated>2026-11-27T13:43:49.983Z</updated>
   <id>https://fesianxu.github.io/</id>
   
   <author>
@@ -15,6 +15,35 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>Score Centering——消除RL训推不一致中的漂移项</title>
+    <link href="https://fesianxu.github.io/2026/11/27/2026-11-27-score-centering/"/>
+    <id>https://fesianxu.github.io/2026/11/27/2026-11-27-score-centering/</id>
+    <published>2026-11-27T02:00:00.000Z</published>
+    <updated>2026-11-27T13:43:49.983Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;RL
+对训练引擎和推理引擎之间的那点数值差异异常敏感，本文把原因归结为策略梯度里一个会随训练累积的漂移项，并给出一个不需要重要性采样的加性修正——score
+centering...&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="大模型后训练" scheme="https://fesianxu.github.io/categories/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
+    
+    
+    <category term="强化学习" scheme="https://fesianxu.github.io/tags/%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0/"/>
+    
+    <category term="训练稳定性" scheme="https://fesianxu.github.io/tags/%E8%AE%AD%E7%BB%83%E7%A8%B3%E5%AE%9A%E6%80%A7/"/>
+    
+    <category term="训练推理不一致" scheme="https://fesianxu.github.io/tags/%E8%AE%AD%E7%BB%83%E6%8E%A8%E7%90%86%E4%B8%8D%E4%B8%80%E8%87%B4/"/>
+    
+    <category term="策略梯度" scheme="https://fesianxu.github.io/tags/%E7%AD%96%E7%95%A5%E6%A2%AF%E5%BA%A6/"/>
+    
+    <category term="重要性采样" scheme="https://fesianxu.github.io/tags/%E9%87%8D%E8%A6%81%E6%80%A7%E9%87%87%E6%A0%B7/"/>
+    
+  </entry>
   
   <entry>
     <title>偏好指引下的视觉特征最优化</title>
@@ -82,9 +111,9 @@ SFT，强化学习能生成更强且更为精确定位的视觉表示，从而�
     <category term="多模态检索" scheme="https://fesianxu.github.io/categories/%E5%A4%9A%E6%A8%A1%E6%80%81%E6%A3%80%E7%B4%A2/"/>
     
     
-    <category term="图片搜索" scheme="https://fesianxu.github.io/tags/%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2/"/>
-    
     <category term="对比学习" scheme="https://fesianxu.github.io/tags/%E5%AF%B9%E6%AF%94%E5%AD%A6%E4%B9%A0/"/>
+    
+    <category term="图片搜索" scheme="https://fesianxu.github.io/tags/%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2/"/>
     
     <category term="多模态模型" scheme="https://fesianxu.github.io/tags/%E5%A4%9A%E6%A8%A1%E6%80%81%E6%A8%A1%E5%9E%8B/"/>
     
@@ -471,29 +500,6 @@ Laws），也即是通过扩展奖励模型的模型大小、数据量等去提�
     <category term="视觉语义摘要" scheme="https://fesianxu.github.io/tags/%E8%A7%86%E8%A7%89%E8%AF%AD%E4%B9%89%E6%91%98%E8%A6%81/"/>
     
     <category term="多模态信息提取" scheme="https://fesianxu.github.io/tags/%E5%A4%9A%E6%A8%A1%E6%80%81%E4%BF%A1%E6%81%AF%E6%8F%90%E5%8F%96/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Flamingo：一种交织图文的视觉语言大模型方法</title>
-    <link href="https://fesianxu.github.io/2024/10/18/flamingo-20241018/"/>
-    <id>https://fesianxu.github.io/2024/10/18/flamingo-20241018/</id>
-    <published>2024-10-17T16:19:36.000Z</published>
-    <updated>2024-10-17T16:28:00.746Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;Flamingo算是DeepMind的多模态融合LLM的一个较老的工作了（2022年），之前粗略读过没来得及及时总结，本次过年笔者重新细读了论文，发现其在50多页的论文中有着不少细节...&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="多模态大模型" scheme="https://fesianxu.github.io/categories/%E5%A4%9A%E6%A8%A1%E6%80%81%E5%A4%A7%E6%A8%A1%E5%9E%8B/"/>
-    
-    
-    <category term="多模态大模型" scheme="https://fesianxu.github.io/tags/%E5%A4%9A%E6%A8%A1%E6%80%81%E5%A4%A7%E6%A8%A1%E5%9E%8B/"/>
-    
-    <category term="视觉连接器" scheme="https://fesianxu.github.io/tags/%E8%A7%86%E8%A7%89%E8%BF%9E%E6%8E%A5%E5%99%A8/"/>
-    
-    <category term="交织图文训练" scheme="https://fesianxu.github.io/tags/%E4%BA%A4%E7%BB%87%E5%9B%BE%E6%96%87%E8%AE%AD%E7%BB%83/"/>
     
   </entry>
   
