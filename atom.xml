@@ -6,7 +6,7 @@
   <link href="https://fesianxu.github.io/atom.xml" rel="self"/>
   
   <link href="https://fesianxu.github.io/"/>
-  <updated>2026-11-28T09:29:39.570Z</updated>
+  <updated>2026-11-28T12:06:30.057Z</updated>
   <id>https://fesianxu.github.io/</id>
   
   <author>
@@ -15,6 +15,38 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>MOPD——把几个领域专才，并回一个通才</title>
+    <link href="https://fesianxu.github.io/2026/11/28/2026-11-28-mopd/"/>
+    <id>https://fesianxu.github.io/2026/11/28/2026-11-28-mopd/</id>
+    <published>2026-11-28T11:00:00.000Z</published>
+    <updated>2026-11-28T12:06:30.057Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;多领域后训练真正难的不是训出几个专才，而是把它们并回一个模型：混合 RL
+互相干扰，串行 RL 会遗忘，离线蒸馏有曝光偏差，权重合并又不稳。MOPD
+把“能力生产”和“能力整合”拆开——各领域并行训 RL 教师，再让学生在自己的
+rollout 上按 prompt 路由、逐 token 向对应教师做 reverse
+KL；Qwen3-30B-A3B 上，MOPD 把学生到教师的差距平均补上了 93.7%（归一化分
+0.937，最强基线 0.882），并已用在 309B 的 MiMo-V2-Flash 上。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="大模型后训练" scheme="https://fesianxu.github.io/categories/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
+    
+    
+    <category term="GRPO" scheme="https://fesianxu.github.io/tags/GRPO/"/>
+    
+    <category term="在线蒸馏" scheme="https://fesianxu.github.io/tags/%E5%9C%A8%E7%BA%BF%E8%92%B8%E9%A6%8F/"/>
+    
+    <category term="多教师蒸馏" scheme="https://fesianxu.github.io/tags/%E5%A4%9A%E6%95%99%E5%B8%88%E8%92%B8%E9%A6%8F/"/>
+    
+    <category term="后训练" scheme="https://fesianxu.github.io/tags/%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
+    
+    <category term="能力整合" scheme="https://fesianxu.github.io/tags/%E8%83%BD%E5%8A%9B%E6%95%B4%E5%90%88/"/>
+    
+  </entry>
   
   <entry>
     <title>ReLIFT——RL 学不会的难题，用 SFT 补上</title>
@@ -115,11 +147,11 @@ SFT，强化学习能生成更强且更为精确定位的视觉表示，从而�
     <category term="大模型" scheme="https://fesianxu.github.io/categories/%E5%A4%A7%E6%A8%A1%E5%9E%8B/"/>
     
     
+    <category term="大模型" scheme="https://fesianxu.github.io/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B/"/>
+    
     <category term="生成式奖励模型" scheme="https://fesianxu.github.io/tags/%E7%94%9F%E6%88%90%E5%BC%8F%E5%A5%96%E5%8A%B1%E6%A8%A1%E5%9E%8B/"/>
     
     <category term="奖励模型推理过程对齐" scheme="https://fesianxu.github.io/tags/%E5%A5%96%E5%8A%B1%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E8%BF%87%E7%A8%8B%E5%AF%B9%E9%BD%90/"/>
-    
-    <category term="大模型" scheme="https://fesianxu.github.io/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B/"/>
     
     <category term="大模型后训练" scheme="https://fesianxu.github.io/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
     
@@ -142,9 +174,9 @@ SFT，强化学习能生成更强且更为精确定位的视觉表示，从而�
     <category term="多模态检索" scheme="https://fesianxu.github.io/categories/%E5%A4%9A%E6%A8%A1%E6%80%81%E6%A3%80%E7%B4%A2/"/>
     
     
-    <category term="图片搜索" scheme="https://fesianxu.github.io/tags/%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2/"/>
-    
     <category term="对比学习" scheme="https://fesianxu.github.io/tags/%E5%AF%B9%E6%AF%94%E5%AD%A6%E4%B9%A0/"/>
+    
+    <category term="图片搜索" scheme="https://fesianxu.github.io/tags/%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2/"/>
     
     <category term="多模态模型" scheme="https://fesianxu.github.io/tags/%E5%A4%9A%E6%A8%A1%E6%80%81%E6%A8%A1%E5%9E%8B/"/>
     
@@ -197,9 +229,9 @@ SFT，强化学习能生成更强且更为精确定位的视觉表示，从而�
     <category term="大模型后训练" scheme="https://fesianxu.github.io/categories/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
     
     
-    <category term="大模型后训练" scheme="https://fesianxu.github.io/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
-    
     <category term="偏好对齐" scheme="https://fesianxu.github.io/tags/%E5%81%8F%E5%A5%BD%E5%AF%B9%E9%BD%90/"/>
+    
+    <category term="大模型后训练" scheme="https://fesianxu.github.io/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
     
     <category term="DPO" scheme="https://fesianxu.github.io/tags/DPO/"/>
     
@@ -483,25 +515,6 @@ Laws），也即是通过扩展奖励模型的模型大小、数据量等去提�
     
     
     <category term="pytorch使用教程" scheme="https://fesianxu.github.io/tags/pytorch%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>rsync 用于远程/本地 文件的拷贝（可以实现差量复制）</title>
-    <link href="https://fesianxu.github.io/2024/11/06/rsync-cmd-20241106/"/>
-    <id>https://fesianxu.github.io/2024/11/06/rsync-cmd-20241106/</id>
-    <published>2024-11-05T16:29:17.000Z</published>
-    <updated>2026-11-27T14:49:07.654Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;&lt;code&gt;rsync&lt;/code&gt;的基本使用方法...&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="linux使用" scheme="https://fesianxu.github.io/categories/linux%E4%BD%BF%E7%94%A8/"/>
-    
-    
-    <category term="linux常见命令" scheme="https://fesianxu.github.io/tags/linux%E5%B8%B8%E8%A7%81%E5%91%BD%E4%BB%A4/"/>
     
   </entry>
   
