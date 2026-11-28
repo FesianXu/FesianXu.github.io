@@ -6,7 +6,7 @@
   <link href="https://fesianxu.github.io/atom.xml" rel="self"/>
   
   <link href="https://fesianxu.github.io/"/>
-  <updated>2026-11-27T13:43:49.983Z</updated>
+  <updated>2026-11-28T09:29:39.570Z</updated>
   <id>https://fesianxu.github.io/</id>
   
   <author>
@@ -17,11 +17,42 @@
   <generator uri="https://hexo.io/">Hexo</generator>
   
   <entry>
+    <title>ReLIFT——RL 学不会的难题，用 SFT 补上</title>
+    <link href="https://fesianxu.github.io/2026/11/27/2026-11-27-relift/"/>
+    <id>https://fesianxu.github.io/2026/11/27/2026-11-27-relift/</id>
+    <published>2026-11-27T07:00:00.000Z</published>
+    <updated>2026-11-28T09:29:39.570Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;RLVR 基本只能在模型已经会做的题上打转，SFT 又容易把会的题学丢。ReLIFT
+的做法是按当前策略的失败率挑题：8 条 rollout
+全错就收一份强模型解答，攒够一批插一步带熵正则的 SFT，只用 8.6k
+条示范就把 Qwen2.5-Math-7B 的平均分做到 52.6，比纯 SFT 高 3.6、比纯 RL
+高 5.7，回答还更短。&lt;br&gt;&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="大模型后训练" scheme="https://fesianxu.github.io/categories/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
+    
+    
+    <category term="强化学习" scheme="https://fesianxu.github.io/tags/%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0/"/>
+    
+    <category term="监督微调" scheme="https://fesianxu.github.io/tags/%E7%9B%91%E7%9D%A3%E5%BE%AE%E8%B0%83/"/>
+    
+    <category term="数学推理" scheme="https://fesianxu.github.io/tags/%E6%95%B0%E5%AD%A6%E6%8E%A8%E7%90%86/"/>
+    
+    <category term="GRPO" scheme="https://fesianxu.github.io/tags/GRPO/"/>
+    
+    <category term="课程学习" scheme="https://fesianxu.github.io/tags/%E8%AF%BE%E7%A8%8B%E5%AD%A6%E4%B9%A0/"/>
+    
+  </entry>
+  
+  <entry>
     <title>Score Centering——消除RL训推不一致中的漂移项</title>
     <link href="https://fesianxu.github.io/2026/11/27/2026-11-27-score-centering/"/>
     <id>https://fesianxu.github.io/2026/11/27/2026-11-27-score-centering/</id>
     <published>2026-11-27T02:00:00.000Z</published>
-    <updated>2026-11-27T13:43:49.983Z</updated>
+    <updated>2026-11-27T14:49:06.863Z</updated>
     
     
     <summary type="html">&lt;p&gt;RL
@@ -50,7 +81,7 @@ centering...&lt;/p&gt;</summary>
     <link href="https://fesianxu.github.io/2026/04/18/pivot-dpo-in-mllm-20260418/"/>
     <id>https://fesianxu.github.io/2026/04/18/pivot-dpo-in-mllm-20260418/</id>
     <published>2026-04-18T15:22:22.000Z</published>
-    <updated>2026-04-18T15:56:52.402Z</updated>
+    <updated>2026-11-27T14:49:07.579Z</updated>
     
     
     <summary type="html">&lt;p&gt;相较于
@@ -74,7 +105,7 @@ SFT，强化学习能生成更强且更为精确定位的视觉表示，从而�
     <link href="https://fesianxu.github.io/2026/02/27/align-reasoning-of-reward-model-20260227/"/>
     <id>https://fesianxu.github.io/2026/02/27/align-reasoning-of-reward-model-20260227/</id>
     <published>2026-02-27T15:25:50.000Z</published>
-    <updated>2026-02-27T15:33:57.320Z</updated>
+    <updated>2026-11-27T14:49:06.937Z</updated>
     
     
     <summary type="html">&lt;p&gt;奖励模型的结果精度并非评价其性能的唯一标准，模型得出正确结果的推理过程合理性也需要进行建模优化...&lt;/p&gt;</summary>
@@ -101,7 +132,7 @@ SFT，强化学习能生成更强且更为精确定位的视觉表示，从而�
     <link href="https://fesianxu.github.io/2026/01/11/relsim-20260111/"/>
     <id>https://fesianxu.github.io/2026/01/11/relsim-20260111/</id>
     <published>2026-01-11T09:27:38.000Z</published>
-    <updated>2026-01-11T10:02:28.329Z</updated>
+    <updated>2026-11-27T14:49:07.594Z</updated>
     
     
     <summary type="html">&lt;p&gt;不同于传统的属性语义相似度，关系视觉相似尝试度量图片之间的关系逻辑上的相似度...&lt;/p&gt;</summary>
@@ -111,9 +142,9 @@ SFT，强化学习能生成更强且更为精确定位的视觉表示，从而�
     <category term="多模态检索" scheme="https://fesianxu.github.io/categories/%E5%A4%9A%E6%A8%A1%E6%80%81%E6%A3%80%E7%B4%A2/"/>
     
     
-    <category term="对比学习" scheme="https://fesianxu.github.io/tags/%E5%AF%B9%E6%AF%94%E5%AD%A6%E4%B9%A0/"/>
-    
     <category term="图片搜索" scheme="https://fesianxu.github.io/tags/%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2/"/>
+    
+    <category term="对比学习" scheme="https://fesianxu.github.io/tags/%E5%AF%B9%E6%AF%94%E5%AD%A6%E4%B9%A0/"/>
     
     <category term="多模态模型" scheme="https://fesianxu.github.io/tags/%E5%A4%9A%E6%A8%A1%E6%80%81%E6%A8%A1%E5%9E%8B/"/>
     
@@ -128,7 +159,7 @@ SFT，强化学习能生成更强且更为精确定位的视觉表示，从而�
     <link href="https://fesianxu.github.io/2025/09/13/vlm-overlook-visual-repr-20250913/"/>
     <id>https://fesianxu.github.io/2025/09/13/vlm-overlook-visual-repr-20250913/</id>
     <published>2025-09-13T02:00:22.000Z</published>
-    <updated>2025-09-13T02:04:49.475Z</updated>
+    <updated>2026-11-27T14:49:08.243Z</updated>
     
     
     <summary type="html">&lt;p&gt;这两天看到一篇新挂在arxiv上的文章
@@ -156,7 +187,7 @@ SFT，强化学习能生成更强且更为精确定位的视觉表示，从而�
     <link href="https://fesianxu.github.io/2025/09/13/dpo-and-ppo-in-llm-20250913/"/>
     <id>https://fesianxu.github.io/2025/09/13/dpo-and-ppo-in-llm-20250913/</id>
     <published>2025-09-13T01:48:43.000Z</published>
-    <updated>2025-09-13T02:29:51.333Z</updated>
+    <updated>2026-11-27T14:49:07.183Z</updated>
     
     
     <summary type="html">&lt;p&gt;也许一文能够看懂的DPO和PPO方法...&lt;/p&gt;</summary>
@@ -183,7 +214,7 @@ SFT，强化学习能生成更强且更为精确定位的视觉表示，从而�
     <link href="https://fesianxu.github.io/2025/03/24/bonbon-20250324/"/>
     <id>https://fesianxu.github.io/2025/03/24/bonbon-20250324/</id>
     <published>2025-03-24T08:02:11.000Z</published>
-    <updated>2025-03-24T16:08:40.718Z</updated>
+    <updated>2026-11-27T14:49:06.996Z</updated>
     
     
     <summary type="html">&lt;p&gt;BoNBoN结合了行为模仿和偏好对齐，在模型的Best-of-N结果基础上进行对齐...&lt;/p&gt;</summary>
@@ -208,7 +239,7 @@ SFT，强化学习能生成更强且更为精确定位的视觉表示，从而�
     <link href="https://fesianxu.github.io/2025/03/14/compute-optimal-llm-20250314/"/>
     <id>https://fesianxu.github.io/2025/03/14/compute-optimal-llm-20250314/</id>
     <published>2025-03-14T00:37:52.000Z</published>
-    <updated>2025-03-14T00:42:23.467Z</updated>
+    <updated>2026-11-27T14:49:07.060Z</updated>
     
     
     <summary type="html">&lt;p&gt;如果给定了计算预算C，如何分配LLM的模型尺寸N和训练的数据量D，才能使得模型的效果L最好呢...&lt;/p&gt;</summary>
@@ -233,7 +264,7 @@ SFT，强化学习能生成更强且更为精确定位的视觉表示，从而�
     <link href="https://fesianxu.github.io/2025/03/02/test-time-scaling-laws-20250302/"/>
     <id>https://fesianxu.github.io/2025/03/02/test-time-scaling-laws-20250302/</id>
     <published>2025-03-02T14:25:12.000Z</published>
-    <updated>2025-03-02T14:32:30.505Z</updated>
+    <updated>2026-11-27T14:49:08.077Z</updated>
     
     
     <summary type="html">&lt;p&gt;大模型的尺度扩展定律告诉我们：『LLM的性能会随着模型的参数量、模型的训练量、模型的训练数据量的增加而增加』。训练存在尺度扩展定律，测试也存在尺度扩展定律，实践告诉我们在推理时候增大计算量，往往可以获得模型性能收益。那么在给定了计算预算的前提下，如何安排预算才能达到最好的模型效果呢？&lt;/p&gt;</summary>
@@ -256,7 +287,7 @@ SFT，强化学习能生成更强且更为精确定位的视觉表示，从而�
     <link href="https://fesianxu.github.io/2025/02/09/world-model-polytope/"/>
     <id>https://fesianxu.github.io/2025/02/09/world-model-polytope/</id>
     <published>2025-02-09T14:51:58.000Z</published>
-    <updated>2025-02-09T14:53:54.386Z</updated>
+    <updated>2026-11-27T14:49:08.279Z</updated>
     
     
     <summary type="html">&lt;p&gt;本文记一下我的一个胡思乱想，也不知道有没有现有的论文去研究这个东西，有空我去看看...&lt;/p&gt;</summary>
@@ -277,7 +308,7 @@ SFT，强化学习能生成更强且更为精确定位的视觉表示，从而�
     <link href="https://fesianxu.github.io/2025/02/09/internet-work-20250209/"/>
     <id>https://fesianxu.github.io/2025/02/09/internet-work-20250209/</id>
     <published>2025-02-09T14:47:38.000Z</published>
-    <updated>2025-02-09T14:51:23.920Z</updated>
+    <updated>2026-11-27T14:49:07.498Z</updated>
     
     
     <summary type="html">&lt;p&gt;你我皆牛马，活在网中间~&lt;/p&gt;</summary>
@@ -304,7 +335,7 @@ SFT，强化学习能生成更强且更为精确定位的视觉表示，从而�
     <link href="https://fesianxu.github.io/2025/02/09/scaling-law-in-reward-model-20250209/"/>
     <id>https://fesianxu.github.io/2025/02/09/scaling-law-in-reward-model-20250209/</id>
     <published>2025-02-09T01:18:49.000Z</published>
-    <updated>2025-02-09T02:00:29.741Z</updated>
+    <updated>2026-11-27T14:49:07.654Z</updated>
     
     
     <summary type="html">&lt;p&gt;奖励模型（Reward Model）中的尺度扩展规律（Scaling
@@ -332,7 +363,7 @@ Laws），也即是通过扩展奖励模型的模型大小、数据量等去提�
     <link href="https://fesianxu.github.io/2025/01/11/MeCo-20250111/"/>
     <id>https://fesianxu.github.io/2025/01/11/MeCo-20250111/</id>
     <published>2025-01-11T03:21:32.000Z</published>
-    <updated>2025-01-11T03:27:29.363Z</updated>
+    <updated>2026-11-27T14:49:06.888Z</updated>
     
     
     <summary type="html">&lt;p&gt;最近看到一篇预训练的文章，只在每条预训练数据的前面加上一个源信息（即是该信息的URL信息），就能加速训练（+33%）并且提升下游任务的效果...&lt;/p&gt;</summary>
@@ -353,7 +384,7 @@ Laws），也即是通过扩展奖励模型的模型大小、数据量等去提�
     <link href="https://fesianxu.github.io/2025/01/05/doremi-llm-pretrain-20250105/"/>
     <id>https://fesianxu.github.io/2025/01/05/doremi-llm-pretrain-20250105/</id>
     <published>2025-01-05T15:31:00.000Z</published>
-    <updated>2025-01-05T16:00:50.862Z</updated>
+    <updated>2026-11-27T14:49:07.175Z</updated>
     
     
     <summary type="html">&lt;p&gt;LLM的预训练是决定其底座能力的至关重要的步骤，其预训练数据通常会包含有多种领域的数据，如何调整不同领域的数据配比（可以理解为采样频率）是极其重要的大模型预训练研究点...&lt;/p&gt;</summary>
@@ -378,7 +409,7 @@ Laws），也即是通过扩展奖励模型的模型大小、数据量等去提�
     <link href="https://fesianxu.github.io/2024/12/21/shell-multiprocess-worker-20241221/"/>
     <id>https://fesianxu.github.io/2024/12/21/shell-multiprocess-worker-20241221/</id>
     <published>2024-12-21T08:00:50.000Z</published>
-    <updated>2024-12-21T08:11:18.576Z</updated>
+    <updated>2026-11-27T14:49:07.673Z</updated>
     
     
     <summary type="html">&lt;p&gt;基于shell的简单好用多进程wrapper...&lt;/p&gt;</summary>
@@ -399,7 +430,7 @@ Laws），也即是通过扩展奖励模型的模型大小、数据量等去提�
     <link href="https://fesianxu.github.io/2024/11/10/catlip-20241110/"/>
     <id>https://fesianxu.github.io/2024/11/10/catlip-20241110/</id>
     <published>2024-11-10T11:19:47.000Z</published>
-    <updated>2024-11-10T12:36:30.927Z</updated>
+    <updated>2026-11-27T14:49:07.001Z</updated>
     
     
     <summary type="html">&lt;p&gt;传统的CLIP采用对比学习的方式进行预训练，通常需要汇聚多张节点的多张设备的特征向量以进行打分矩阵的计算，训练速度通常都较慢...&lt;/p&gt;</summary>
@@ -422,7 +453,7 @@ Laws），也即是通过扩展奖励模型的模型大小、数据量等去提�
     <link href="https://fesianxu.github.io/2024/11/06/remote-server-for-jupyter-notebook-20241106/"/>
     <id>https://fesianxu.github.io/2024/11/06/remote-server-for-jupyter-notebook-20241106/</id>
     <published>2024-11-05T16:35:15.000Z</published>
-    <updated>2024-11-10T11:40:53.181Z</updated>
+    <updated>2026-11-27T14:49:07.652Z</updated>
     
     
     <summary type="html">&lt;p&gt;穿透内网，访问jupyter notebook...&lt;/p&gt;</summary>
@@ -441,7 +472,7 @@ Laws），也即是通过扩展奖励模型的模型大小、数据量等去提�
     <link href="https://fesianxu.github.io/2024/11/06/pytorch-fold-unfold-20241106/"/>
     <id>https://fesianxu.github.io/2024/11/06/pytorch-fold-unfold-20241106/</id>
     <published>2024-11-05T16:31:38.000Z</published>
-    <updated>2024-11-10T10:51:17.698Z</updated>
+    <updated>2026-11-27T14:49:07.593Z</updated>
     
     
     <summary type="html">&lt;p&gt;pytorch中&lt;code&gt;fold&lt;/code&gt;和&lt;code&gt;unfold&lt;/code&gt;函数的日常使用方法...&lt;/p&gt;</summary>
@@ -460,7 +491,7 @@ Laws），也即是通过扩展奖励模型的模型大小、数据量等去提�
     <link href="https://fesianxu.github.io/2024/11/06/rsync-cmd-20241106/"/>
     <id>https://fesianxu.github.io/2024/11/06/rsync-cmd-20241106/</id>
     <published>2024-11-05T16:29:17.000Z</published>
-    <updated>2024-12-21T08:14:28.688Z</updated>
+    <updated>2026-11-27T14:49:07.654Z</updated>
     
     
     <summary type="html">&lt;p&gt;&lt;code&gt;rsync&lt;/code&gt;的基本使用方法...&lt;/p&gt;</summary>
@@ -471,35 +502,6 @@ Laws），也即是通过扩展奖励模型的模型大小、数据量等去提�
     
     
     <category term="linux常见命令" scheme="https://fesianxu.github.io/tags/linux%E5%B8%B8%E8%A7%81%E5%91%BD%E4%BB%A4/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>解耦多模态大模型中的视觉语义压缩与视觉语义摘要</title>
-    <link href="https://fesianxu.github.io/2024/11/06/decouple-compression-abstraction-mllm-20241106/"/>
-    <id>https://fesianxu.github.io/2024/11/06/decouple-compression-abstraction-mllm-20241106/</id>
-    <published>2024-11-05T16:22:11.000Z</published>
-    <updated>2024-11-05T16:26:24.697Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;在多模态大模型中，视觉连接器大致可以分为压缩型和非圧缩型，其中BLIP2提出的Q-Former
-[1] 是压缩型视觉连接器的代表工作之一。在论文 [2]
-中，作者对Q-Former的作用提出了质疑和分析，本文进行笔记，希望对读者有所帮助...&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="多模态大模型" scheme="https://fesianxu.github.io/categories/%E5%A4%9A%E6%A8%A1%E6%80%81%E5%A4%A7%E6%A8%A1%E5%9E%8B/"/>
-    
-    
-    <category term="多模态大模型" scheme="https://fesianxu.github.io/tags/%E5%A4%9A%E6%A8%A1%E6%80%81%E5%A4%A7%E6%A8%A1%E5%9E%8B/"/>
-    
-    <category term="视觉连接器" scheme="https://fesianxu.github.io/tags/%E8%A7%86%E8%A7%89%E8%BF%9E%E6%8E%A5%E5%99%A8/"/>
-    
-    <category term="视觉语义压缩" scheme="https://fesianxu.github.io/tags/%E8%A7%86%E8%A7%89%E8%AF%AD%E4%B9%89%E5%8E%8B%E7%BC%A9/"/>
-    
-    <category term="视觉语义摘要" scheme="https://fesianxu.github.io/tags/%E8%A7%86%E8%A7%89%E8%AF%AD%E4%B9%89%E6%91%98%E8%A6%81/"/>
-    
-    <category term="多模态信息提取" scheme="https://fesianxu.github.io/tags/%E5%A4%9A%E6%A8%A1%E6%80%81%E4%BF%A1%E6%81%AF%E6%8F%90%E5%8F%96/"/>
     
   </entry>
   
