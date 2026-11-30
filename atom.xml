@@ -6,7 +6,7 @@
   <link href="https://fesianxu.github.io/atom.xml" rel="self"/>
   
   <link href="https://fesianxu.github.io/"/>
-  <updated>2026-11-28T12:06:30.057Z</updated>
+  <updated>2026-11-30T16:49:27.071Z</updated>
   <id>https://fesianxu.github.io/</id>
   
   <author>
@@ -15,6 +15,35 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>把答案当条件，而不是标签：OPSD 与 OPST 的两条自提升路线</title>
+    <link href="https://fesianxu.github.io/2026/11/29/2026-11-29-opsd-opst/"/>
+    <id>https://fesianxu.github.io/2026/11/29/2026-11-29-opsd-opst/</id>
+    <published>2026-11-29T02:00:00.000Z</published>
+    <updated>2026-11-30T16:49:27.071Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;两篇工作共享同一个套路：把“答案/解法”当作 teacher
+的条件，而不是训练目标；差别只在于人类数据退到哪一步——OPSD
+还留着题目和标准解，OPST 连题目都让模型自己出。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="大模型后训练" scheme="https://fesianxu.github.io/categories/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
+    
+    
+    <category term="在线蒸馏" scheme="https://fesianxu.github.io/tags/%E5%9C%A8%E7%BA%BF%E8%92%B8%E9%A6%8F/"/>
+    
+    <category term="后训练" scheme="https://fesianxu.github.io/tags/%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
+    
+    <category term="自蒸馏" scheme="https://fesianxu.github.io/tags/%E8%87%AA%E8%92%B8%E9%A6%8F/"/>
+    
+    <category term="特权信息" scheme="https://fesianxu.github.io/tags/%E7%89%B9%E6%9D%83%E4%BF%A1%E6%81%AF/"/>
+    
+    <category term="数据合成" scheme="https://fesianxu.github.io/tags/%E6%95%B0%E6%8D%AE%E5%90%88%E6%88%90/"/>
+    
+  </entry>
   
   <entry>
     <title>MOPD——把几个领域专才，并回一个通才</title>
@@ -147,11 +176,11 @@ SFT，强化学习能生成更强且更为精确定位的视觉表示，从而�
     <category term="大模型" scheme="https://fesianxu.github.io/categories/%E5%A4%A7%E6%A8%A1%E5%9E%8B/"/>
     
     
-    <category term="大模型" scheme="https://fesianxu.github.io/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B/"/>
-    
     <category term="生成式奖励模型" scheme="https://fesianxu.github.io/tags/%E7%94%9F%E6%88%90%E5%BC%8F%E5%A5%96%E5%8A%B1%E6%A8%A1%E5%9E%8B/"/>
     
     <category term="奖励模型推理过程对齐" scheme="https://fesianxu.github.io/tags/%E5%A5%96%E5%8A%B1%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E8%BF%87%E7%A8%8B%E5%AF%B9%E9%BD%90/"/>
+    
+    <category term="大模型" scheme="https://fesianxu.github.io/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B/"/>
     
     <category term="大模型后训练" scheme="https://fesianxu.github.io/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
     
@@ -229,9 +258,9 @@ SFT，强化学习能生成更强且更为精确定位的视觉表示，从而�
     <category term="大模型后训练" scheme="https://fesianxu.github.io/categories/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
     
     
-    <category term="偏好对齐" scheme="https://fesianxu.github.io/tags/%E5%81%8F%E5%A5%BD%E5%AF%B9%E9%BD%90/"/>
-    
     <category term="大模型后训练" scheme="https://fesianxu.github.io/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
+    
+    <category term="偏好对齐" scheme="https://fesianxu.github.io/tags/%E5%81%8F%E5%A5%BD%E5%AF%B9%E9%BD%90/"/>
     
     <category term="DPO" scheme="https://fesianxu.github.io/tags/DPO/"/>
     
@@ -496,25 +525,6 @@ Laws），也即是通过扩展奖励模型的模型大小、数据量等去提�
     
     
     <category term="工作环境搭建" scheme="https://fesianxu.github.io/tags/%E5%B7%A5%E4%BD%9C%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>pytorch手动实现滑动窗口操作，论fold和unfold函数的使用</title>
-    <link href="https://fesianxu.github.io/2024/11/06/pytorch-fold-unfold-20241106/"/>
-    <id>https://fesianxu.github.io/2024/11/06/pytorch-fold-unfold-20241106/</id>
-    <published>2024-11-05T16:31:38.000Z</published>
-    <updated>2026-11-27T14:49:07.593Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;pytorch中&lt;code&gt;fold&lt;/code&gt;和&lt;code&gt;unfold&lt;/code&gt;函数的日常使用方法...&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="pytorch使用" scheme="https://fesianxu.github.io/categories/pytorch%E4%BD%BF%E7%94%A8/"/>
-    
-    
-    <category term="pytorch使用教程" scheme="https://fesianxu.github.io/tags/pytorch%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/"/>
     
   </entry>
   
