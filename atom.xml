@@ -224,11 +224,11 @@ teacher 多看一眼标准答案，token
     
     <category term="在线蒸馏" scheme="https://fesianxu.github.io/tags/%E5%9C%A8%E7%BA%BF%E8%92%B8%E9%A6%8F/"/>
     
+    <category term="测试时扩展" scheme="https://fesianxu.github.io/tags/%E6%B5%8B%E8%AF%95%E6%97%B6%E6%89%A9%E5%B1%95/"/>
+    
     <category term="自蒸馏" scheme="https://fesianxu.github.io/tags/%E8%87%AA%E8%92%B8%E9%A6%8F/"/>
     
     <category term="特权信息" scheme="https://fesianxu.github.io/tags/%E7%89%B9%E6%9D%83%E4%BF%A1%E6%81%AF/"/>
-    
-    <category term="测试时扩展" scheme="https://fesianxu.github.io/tags/%E6%B5%8B%E8%AF%95%E6%97%B6%E6%89%A9%E5%B1%95/"/>
     
     <category term="推理" scheme="https://fesianxu.github.io/tags/%E6%8E%A8%E7%90%86/"/>
     
@@ -287,9 +287,9 @@ KL；Qwen3-30B-A3B 上，MOPD 把学生到教师的差距平均补上了 93.7%�
     
     <category term="在线蒸馏" scheme="https://fesianxu.github.io/tags/%E5%9C%A8%E7%BA%BF%E8%92%B8%E9%A6%8F/"/>
     
-    <category term="后训练" scheme="https://fesianxu.github.io/tags/%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
-    
     <category term="多教师蒸馏" scheme="https://fesianxu.github.io/tags/%E5%A4%9A%E6%95%99%E5%B8%88%E8%92%B8%E9%A6%8F/"/>
+    
+    <category term="后训练" scheme="https://fesianxu.github.io/tags/%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
     
     <category term="能力整合" scheme="https://fesianxu.github.io/tags/%E8%83%BD%E5%8A%9B%E6%95%B4%E5%90%88/"/>
     
@@ -318,11 +318,11 @@ teacher
     
     <category term="在线蒸馏" scheme="https://fesianxu.github.io/tags/%E5%9C%A8%E7%BA%BF%E8%92%B8%E9%A6%8F/"/>
     
+    <category term="后训练" scheme="https://fesianxu.github.io/tags/%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
+    
     <category term="知识蒸馏" scheme="https://fesianxu.github.io/tags/%E7%9F%A5%E8%AF%86%E8%92%B8%E9%A6%8F/"/>
     
     <category term="token 级奖励" scheme="https://fesianxu.github.io/tags/token-%E7%BA%A7%E5%A5%96%E5%8A%B1/"/>
-    
-    <category term="后训练" scheme="https://fesianxu.github.io/tags/%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
     
   </entry>
   
@@ -354,6 +354,34 @@ teacher
     <category term="GRPO" scheme="https://fesianxu.github.io/tags/GRPO/"/>
     
     <category term="课程学习" scheme="https://fesianxu.github.io/tags/%E8%AF%BE%E7%A8%8B%E5%AD%A6%E4%B9%A0/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>后训练的锐化税：pass@1 上去了，pass@K 却下来了</title>
+    <link href="https://fesianxu.github.io/2026/11/27/2026-11-27-sharpening-tax/"/>
+    <id>https://fesianxu.github.io/2026/11/27/2026-11-27-sharpening-tax/</id>
+    <published>2026-11-27T06:00:00.000Z</published>
+    <updated>2026-12-08T14:09:08.264Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;后训练把每道题的成功率推向“总会”或“总不会”两个极端，单次成功率上去了，但多采样几次还能解出来的题目反而变少了。作者把这个代价量化成一个叫
+Sharpening Tax 的指标，并给出一个按题目难度调温的采样器来少交税...&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="大模型后训练" scheme="https://fesianxu.github.io/categories/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
+    
+    
+    <category term="强化学习" scheme="https://fesianxu.github.io/tags/%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0/"/>
+    
+    <category term="后训练锐化" scheme="https://fesianxu.github.io/tags/%E5%90%8E%E8%AE%AD%E7%BB%83%E9%94%90%E5%8C%96/"/>
+    
+    <category term="测试时扩展" scheme="https://fesianxu.github.io/tags/%E6%B5%8B%E8%AF%95%E6%97%B6%E6%89%A9%E5%B1%95/"/>
+    
+    <category term="智能体" scheme="https://fesianxu.github.io/tags/%E6%99%BA%E8%83%BD%E4%BD%93/"/>
+    
+    <category term="自适应采样" scheme="https://fesianxu.github.io/tags/%E8%87%AA%E9%80%82%E5%BA%94%E9%87%87%E6%A0%B7/"/>
     
   </entry>
   
@@ -566,29 +594,6 @@ SFT，强化学习能生成更强且更为精确定位的视觉表示，从而�
     <category term="最佳模型尺寸" scheme="https://fesianxu.github.io/tags/%E6%9C%80%E4%BD%B3%E6%A8%A1%E5%9E%8B%E5%B0%BA%E5%AF%B8/"/>
     
     <category term="最佳预训练数据量" scheme="https://fesianxu.github.io/tags/%E6%9C%80%E4%BD%B3%E9%A2%84%E8%AE%AD%E7%BB%83%E6%95%B0%E6%8D%AE%E9%87%8F/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>大模型推理时的尺度扩展定律</title>
-    <link href="https://fesianxu.github.io/2025/03/02/test-time-scaling-laws-20250302/"/>
-    <id>https://fesianxu.github.io/2025/03/02/test-time-scaling-laws-20250302/</id>
-    <published>2025-03-02T14:25:12.000Z</published>
-    <updated>2026-11-27T14:49:08.077Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;大模型的尺度扩展定律告诉我们：『LLM的性能会随着模型的参数量、模型的训练量、模型的训练数据量的增加而增加』。训练存在尺度扩展定律，测试也存在尺度扩展定律，实践告诉我们在推理时候增大计算量，往往可以获得模型性能收益。那么在给定了计算预算的前提下，如何安排预算才能达到最好的模型效果呢？&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="大规模语言模型" scheme="https://fesianxu.github.io/categories/%E5%A4%A7%E8%A7%84%E6%A8%A1%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B/"/>
-    
-    
-    <category term="大语言模型" scheme="https://fesianxu.github.io/tags/%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B/"/>
-    
-    <category term="测试时尺度扩展" scheme="https://fesianxu.github.io/tags/%E6%B5%8B%E8%AF%95%E6%97%B6%E5%B0%BA%E5%BA%A6%E6%89%A9%E5%B1%95/"/>
-    
-    <category term="Scaling Laws" scheme="https://fesianxu.github.io/tags/Scaling-Laws/"/>
     
   </entry>
   
