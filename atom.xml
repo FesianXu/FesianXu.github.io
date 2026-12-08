@@ -6,7 +6,7 @@
   <link href="https://fesianxu.github.io/atom.xml" rel="self"/>
   
   <link href="https://fesianxu.github.io/"/>
-  <updated>2026-12-08T04:38:34.707Z</updated>
+  <updated>2026-12-08T15:23:28.182Z</updated>
   <id>https://fesianxu.github.io/</id>
   
   <author>
@@ -15,6 +15,36 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>Nemotron-Cascade——把后训练拆成按领域串行的 RL</title>
+    <link href="https://fesianxu.github.io/2026/12/08/2026-12-08-nemotron-cascade/"/>
+    <id>https://fesianxu.github.io/2026/12/08/2026-12-08-nemotron-cascade/</id>
+    <published>2026-12-08T02:00:00.000Z</published>
+    <updated>2026-12-08T15:23:28.182Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;如果 RL
+后训练里最麻烦的地方是不同领域的样本根本没法塞进同一个循环——验证器快慢差几个数量级、该想多长差几倍、超参还得各调各的——那把它们混在一个
+batch
+里一起训，究竟换来了什么？这篇技术报告的答案是：基本什么都没换来，按领域串行地一段一段做，分数更高、工程更省，前面拿到的还不容易丢...&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="大模型后训练" scheme="https://fesianxu.github.io/categories/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
+    
+    
+    <category term="强化学习" scheme="https://fesianxu.github.io/tags/%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0/"/>
+    
+    <category term="级联训练" scheme="https://fesianxu.github.io/tags/%E7%BA%A7%E8%81%94%E8%AE%AD%E7%BB%83/"/>
+    
+    <category term="统一推理模型" scheme="https://fesianxu.github.io/tags/%E7%BB%9F%E4%B8%80%E6%8E%A8%E7%90%86%E6%A8%A1%E5%9E%8B/"/>
+    
+    <category term="RLHF" scheme="https://fesianxu.github.io/tags/RLHF/"/>
+    
+    <category term="可验证奖励" scheme="https://fesianxu.github.io/tags/%E5%8F%AF%E9%AA%8C%E8%AF%81%E5%A5%96%E5%8A%B1/"/>
+    
+  </entry>
   
   <entry>
     <title>ICVL——用上下文里的其它 rollout，把价值函数学到 token 级</title>
@@ -222,9 +252,9 @@ teacher 多看一眼标准答案，token
     <category term="大模型后训练" scheme="https://fesianxu.github.io/categories/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
     
     
-    <category term="在线蒸馏" scheme="https://fesianxu.github.io/tags/%E5%9C%A8%E7%BA%BF%E8%92%B8%E9%A6%8F/"/>
-    
     <category term="测试时扩展" scheme="https://fesianxu.github.io/tags/%E6%B5%8B%E8%AF%95%E6%97%B6%E6%89%A9%E5%B1%95/"/>
+    
+    <category term="在线蒸馏" scheme="https://fesianxu.github.io/tags/%E5%9C%A8%E7%BA%BF%E8%92%B8%E9%A6%8F/"/>
     
     <category term="自蒸馏" scheme="https://fesianxu.github.io/tags/%E8%87%AA%E8%92%B8%E9%A6%8F/"/>
     
@@ -569,31 +599,6 @@ SFT，强化学习能生成更强且更为精确定位的视觉表示，从而�
     <category term="偏好对齐" scheme="https://fesianxu.github.io/tags/%E5%81%8F%E5%A5%BD%E5%AF%B9%E9%BD%90/"/>
     
     <category term="行为模仿" scheme="https://fesianxu.github.io/tags/%E8%A1%8C%E4%B8%BA%E6%A8%A1%E4%BB%BF/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>给定计算预算下的最佳LLM模型尺寸与预训练数据量分配</title>
-    <link href="https://fesianxu.github.io/2025/03/14/compute-optimal-llm-20250314/"/>
-    <id>https://fesianxu.github.io/2025/03/14/compute-optimal-llm-20250314/</id>
-    <published>2025-03-14T00:37:52.000Z</published>
-    <updated>2026-11-27T14:49:07.060Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;如果给定了计算预算C，如何分配LLM的模型尺寸N和训练的数据量D，才能使得模型的效果L最好呢...&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="大规模语言模型" scheme="https://fesianxu.github.io/categories/%E5%A4%A7%E8%A7%84%E6%A8%A1%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B/"/>
-    
-    
-    <category term="LLM" scheme="https://fesianxu.github.io/tags/LLM/"/>
-    
-    <category term="最佳计算预算分配" scheme="https://fesianxu.github.io/tags/%E6%9C%80%E4%BD%B3%E8%AE%A1%E7%AE%97%E9%A2%84%E7%AE%97%E5%88%86%E9%85%8D/"/>
-    
-    <category term="最佳模型尺寸" scheme="https://fesianxu.github.io/tags/%E6%9C%80%E4%BD%B3%E6%A8%A1%E5%9E%8B%E5%B0%BA%E5%AF%B8/"/>
-    
-    <category term="最佳预训练数据量" scheme="https://fesianxu.github.io/tags/%E6%9C%80%E4%BD%B3%E9%A2%84%E8%AE%AD%E7%BB%83%E6%95%B0%E6%8D%AE%E9%87%8F/"/>
     
   </entry>
   
