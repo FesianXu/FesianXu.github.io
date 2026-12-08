@@ -6,7 +6,7 @@
   <link href="https://fesianxu.github.io/atom.xml" rel="self"/>
   
   <link href="https://fesianxu.github.io/"/>
-  <updated>2026-12-07T05:47:29.511Z</updated>
+  <updated>2026-12-08T04:38:34.707Z</updated>
   <id>https://fesianxu.github.io/</id>
   
   <author>
@@ -15,6 +15,38 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>ICVL——用上下文里的其它 rollout，把价值函数学到 token 级</title>
+    <link href="https://fesianxu.github.io/2026/12/04/2026-12-04-icvl-in-context-value-learning/"/>
+    <id>https://fesianxu.github.io/2026/12/04/2026-12-04-icvl-in-context-value-learning/</id>
+    <published>2026-12-03T17:45:00.000Z</published>
+    <updated>2026-12-08T04:38:34.707Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;价值函数在 LLM
+的强化学习里长期只当方差缩减的配角，因为它得同时猜两件它看不见的事：奖励函数怎么判、当前策略接着会怎么走。ICVL
+把同题另外 &lt;span class=&quot;math inline&quot;&gt;&lt;mjx-container class=&quot;MathJax&quot; jax=&quot;SVG&quot;&gt;&lt;svg style=&quot;vertical-align: -0.464ex;&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;4.976ex&quot; height=&quot;1.971ex&quot; role=&quot;img&quot; focusable=&quot;false&quot; viewbox=&quot;0 -666 2199.4 871&quot;&gt;&lt;g stroke=&quot;currentColor&quot; fill=&quot;currentColor&quot; stroke-width=&quot;0&quot; transform=&quot;scale(1,-1)&quot;&gt;&lt;g data-mml-node=&quot;math&quot;&gt;&lt;g data-mml-node=&quot;mi&quot;&gt;&lt;path data-c=&quot;1D454&quot; d=&quot;M311 43Q296 30 267 15T206 0Q143 0 105 45T66 160Q66 265 143 353T314 442Q361 442 401 394L404 398Q406 401 409 404T418 412T431 419T447 422Q461 422 470 413T480 394Q480 379 423 152T363 -80Q345 -134 286 -169T151 -205Q10 -205 10 -137Q10 -111 28 -91T74 -71Q89 -71 102 -80T116 -111Q116 -121 114 -130T107 -144T99 -154T92 -162L90 -164H91Q101 -167 151 -167Q189 -167 211 -155Q234 -144 254 -122T282 -75Q288 -56 298 -13Q311 35 311 43ZM384 328L380 339Q377 350 375 354T369 368T359 382T346 393T328 402T306 405Q262 405 221 352Q191 313 171 233T151 117Q151 38 213 38Q269 38 323 108L331 118L384 328Z&quot;/&gt;&lt;/g&gt;&lt;g data-mml-node=&quot;mo&quot; transform=&quot;translate(699.2,0)&quot;&gt;&lt;path data-c=&quot;2212&quot; d=&quot;M84 237T84 250T98 270H679Q694 262 694 250T679 230H98Q84 237 84 250Z&quot;/&gt;&lt;/g&gt;&lt;g data-mml-node=&quot;mn&quot; transform=&quot;translate(1699.4,0)&quot;&gt;&lt;path data-c=&quot;31&quot; d=&quot;M213 578L200 573Q186 568 160 563T102 556H83V602H102Q149 604 189 617T245 641T273 663Q275 666 285 666Q294 666 302 660V361L303 61Q310 54 315 52T339 48T401 46H427V0H416Q395 3 257 3Q121 3 100 0H88V46H114Q136 46 152 46T177 47T193 50T201 52T207 57T213 61V578Z&quot;/&gt;&lt;/g&gt;&lt;/g&gt;&lt;/g&gt;&lt;/svg&gt;&lt;/mjx-container&gt;&lt;/span&gt; 条 rollout
+连同奖励塞进 critic 的上下文，让它从『猜』变成『对照』；Qwen3-1.7B 上
+GAE 的 &lt;span class=&quot;math inline&quot;&gt;&lt;mjx-container class=&quot;MathJax&quot; jax=&quot;SVG&quot;&gt;&lt;svg style=&quot;vertical-align: -0.027ex;&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;1.319ex&quot; height=&quot;1.597ex&quot; role=&quot;img&quot; focusable=&quot;false&quot; viewbox=&quot;0 -694 583 706&quot;&gt;&lt;g stroke=&quot;currentColor&quot; fill=&quot;currentColor&quot; stroke-width=&quot;0&quot; transform=&quot;scale(1,-1)&quot;&gt;&lt;g data-mml-node=&quot;math&quot;&gt;&lt;g data-mml-node=&quot;mi&quot;&gt;&lt;path data-c=&quot;1D706&quot; d=&quot;M166 673Q166 685 183 694H202Q292 691 316 644Q322 629 373 486T474 207T524 67Q531 47 537 34T546 15T551 6T555 2T556 -2T550 -11H482Q457 3 450 18T399 152L354 277L340 262Q327 246 293 207T236 141Q211 112 174 69Q123 9 111 -1T83 -12Q47 -12 47 20Q47 37 61 52T199 187Q229 216 266 252T321 306L338 322Q338 323 288 462T234 612Q214 657 183 657Q166 657 166 673Z&quot;/&gt;&lt;/g&gt;&lt;/g&gt;&lt;/g&gt;&lt;/svg&gt;&lt;/mjx-container&gt;&lt;/span&gt; 直接压到 0，AIME
+2025 从 GRPO 的 18.96% 抬到 29.27%。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="大模型后训练" scheme="https://fesianxu.github.io/categories/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
+    
+    
+    <category term="强化学习" scheme="https://fesianxu.github.io/tags/%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0/"/>
+    
+    <category term="价值函数" scheme="https://fesianxu.github.io/tags/%E4%BB%B7%E5%80%BC%E5%87%BD%E6%95%B0/"/>
+    
+    <category term="信用分配" scheme="https://fesianxu.github.io/tags/%E4%BF%A1%E7%94%A8%E5%88%86%E9%85%8D/"/>
+    
+    <category term="上下文学习" scheme="https://fesianxu.github.io/tags/%E4%B8%8A%E4%B8%8B%E6%96%87%E5%AD%A6%E4%B9%A0/"/>
+    
+    <category term="PPO" scheme="https://fesianxu.github.io/tags/PPO/"/>
+    
+  </entry>
   
   <entry>
     <title>R3——MoE 强化学习不稳定，根源是训练和推理选了不同的专家</title>
@@ -77,6 +109,68 @@
   </entry>
   
   <entry>
+    <title>DAPO——从 30 分到 50 分：四个技巧，一个共同的问题</title>
+    <link href="https://fesianxu.github.io/2026/12/02/2026-12-02-dapo/"/>
+    <id>https://fesianxu.github.io/2026/12/02/2026-12-02-dapo/</id>
+    <published>2026-12-02T06:00:00.000Z</published>
+    <updated>2026-12-08T04:38:34.708Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;GRPO 在 Qwen2.5-32B 上只能把 AIME 拉到 30 分，DeepSeek 的 RL 能到 47
+分，中间那 17 分差在哪里？DAPO 把这件事拆成四件很具体的事：熵在第 500
+步塌到 0、全对全错的题组 advantage 恒等于 0、长样本里的 token 被 &lt;span class=&quot;math inline&quot;&gt;&lt;mjx-container class=&quot;MathJax&quot; jax=&quot;SVG&quot;&gt;&lt;svg style=&quot;vertical-align: -0.566ex;&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;4.618ex&quot; height=&quot;2.262ex&quot; role=&quot;img&quot; focusable=&quot;false&quot; viewbox=&quot;0 -750 2041 1000&quot;&gt;&lt;g stroke=&quot;currentColor&quot; fill=&quot;currentColor&quot; stroke-width=&quot;0&quot; transform=&quot;scale(1,-1)&quot;&gt;&lt;g data-mml-node=&quot;math&quot;&gt;&lt;g data-mml-node=&quot;mn&quot;&gt;&lt;path data-c=&quot;31&quot; d=&quot;M213 578L200 573Q186 568 160 563T102 556H83V602H102Q149 604 189 617T245 641T273 663Q275 666 285 666Q294 666 302 660V361L303 61Q310 54 315 52T339 48T401 46H427V0H416Q395 3 257 3Q121 3 100 0H88V46H114Q136 46 152 46T177 47T193 50T201 52T207 57T213 61V578Z&quot;/&gt;&lt;/g&gt;&lt;g data-mml-node=&quot;TeXAtom&quot; data-mjx-texclass=&quot;ORD&quot; transform=&quot;translate(500,0)&quot;&gt;&lt;g data-mml-node=&quot;mo&quot;&gt;&lt;path data-c=&quot;2F&quot; d=&quot;M423 750Q432 750 438 744T444 730Q444 725 271 248T92 -240Q85 -250 75 -250Q68 -250 62 -245T56 -231Q56 -221 230 257T407 740Q411 750 423 750Z&quot;/&gt;&lt;/g&gt;&lt;/g&gt;&lt;g data-mml-node=&quot;mo&quot; transform=&quot;translate(1000,0) translate(0 -0.5)&quot;&gt;&lt;path data-c=&quot;7C&quot; d=&quot;M139 -249H137Q125 -249 119 -235V251L120 737Q130 750 139 750Q152 750 159 735V-235Q151 -249 141 -249H139Z&quot;/&gt;&lt;/g&gt;&lt;g data-mml-node=&quot;mi&quot; transform=&quot;translate(1278,0)&quot;&gt;&lt;path data-c=&quot;1D45C&quot; d=&quot;M201 -11Q126 -11 80 38T34 156Q34 221 64 279T146 380Q222 441 301 441Q333 441 341 440Q354 437 367 433T402 417T438 387T464 338T476 268Q476 161 390 75T201 -11ZM121 120Q121 70 147 48T206 26Q250 26 289 58T351 142Q360 163 374 216T388 308Q388 352 370 375Q346 405 306 405Q243 405 195 347Q158 303 140 230T121 120Z&quot;/&gt;&lt;/g&gt;&lt;g data-mml-node=&quot;mo&quot; transform=&quot;translate(1763,0) translate(0 -0.5)&quot;&gt;&lt;path data-c=&quot;7C&quot; d=&quot;M139 -249H137Q125 -249 119 -235V251L120 737Q130 750 139 750Q152 750 159 735V-235Q151 -249 141 -249H139Z&quot;/&gt;&lt;/g&gt;&lt;/g&gt;&lt;/g&gt;&lt;/svg&gt;&lt;/mjx-container&gt;&lt;/span&gt;
+稀释、截断样本被当成“推理错了”去罚。四个技巧各堵一个，AIME 到 50
+分，步数只有 R1-Zero 的一半...&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="大模型后训练" scheme="https://fesianxu.github.io/categories/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
+    
+    
+    <category term="强化学习" scheme="https://fesianxu.github.io/tags/%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0/"/>
+    
+    <category term="GRPO" scheme="https://fesianxu.github.io/tags/GRPO/"/>
+    
+    <category term="大规模训练" scheme="https://fesianxu.github.io/tags/%E5%A4%A7%E8%A7%84%E6%A8%A1%E8%AE%AD%E7%BB%83/"/>
+    
+    <category term="熵坍缩" scheme="https://fesianxu.github.io/tags/%E7%86%B5%E5%9D%8D%E7%BC%A9/"/>
+    
+    <category term="长思维链" scheme="https://fesianxu.github.io/tags/%E9%95%BF%E6%80%9D%E7%BB%B4%E9%93%BE/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>掺一条 R1 的轨迹：LUFFY 让 RLVR 学到自己不会的东西</title>
+    <link href="https://fesianxu.github.io/2026/12/02/2026-12-02-off-policy-guidance/"/>
+    <id>https://fesianxu.github.io/2026/12/02/2026-12-02-off-policy-guidance/</id>
+    <published>2026-12-02T05:00:00.000Z</published>
+    <updated>2026-12-08T04:38:34.707Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;RLVR 的天花板是它只学自己的输出：一道模型做不对的题，组内全是 0，优势
+全是 0，梯度就是 0——不是学得慢，是没有信号。LUFFY
+的解法简单得出乎意料：把一条 R1 的正确轨迹掺进同一个 rollout
+组里，让组内归一化自动决定该模仿还是该探索；代价是熵会塌得更快，所以还得把梯度权重从
+p≈0.5 挪到 p≈0.05。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="大模型后训练" scheme="https://fesianxu.github.io/categories/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
+    
+    
+    <category term="GRPO" scheme="https://fesianxu.github.io/tags/GRPO/"/>
+    
+    <category term="重要性采样" scheme="https://fesianxu.github.io/tags/%E9%87%8D%E8%A6%81%E6%80%A7%E9%87%87%E6%A0%B7/"/>
+    
+    <category term="推理" scheme="https://fesianxu.github.io/tags/%E6%8E%A8%E7%90%86/"/>
+    
+    <category term="RLVR" scheme="https://fesianxu.github.io/tags/RLVR/"/>
+    
+    <category term="离线策略" scheme="https://fesianxu.github.io/tags/%E7%A6%BB%E7%BA%BF%E7%AD%96%E7%95%A5/"/>
+    
+  </entry>
+  
+  <entry>
     <title>GDPO——多奖励 RL 里，advantage 的分辨率丢在求和那一步</title>
     <link href="https://fesianxu.github.io/2026/12/02/2026-12-02-gdpo/"/>
     <id>https://fesianxu.github.io/2026/12/02/2026-12-02-gdpo/</id>
@@ -106,6 +200,37 @@ GRPO 第 400 步之后那次掉点也没有再出现...&lt;/p&gt;</summary>
     <category term="奖励归一化" scheme="https://fesianxu.github.io/tags/%E5%A5%96%E5%8A%B1%E5%BD%92%E4%B8%80%E5%8C%96/"/>
     
     <category term="长度约束" scheme="https://fesianxu.github.io/tags/%E9%95%BF%E5%BA%A6%E7%BA%A6%E6%9D%9F/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>分叉点上的反号：为什么 OPSD 教不好 thinking model</title>
+    <link href="https://fesianxu.github.io/2026/12/01/2026-12-01-opd-rethink/"/>
+    <id>https://fesianxu.github.io/2026/12/01/2026-12-01-opd-rethink/</id>
+    <published>2026-12-01T02:00:00.000Z</published>
+    <updated>2026-12-08T04:38:34.708Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;我们原以为 thinking model
+最适合自蒸馏，因为它会验证、会回溯、会自我纠错；可这篇工作发现恰好相反——只要
+teacher 多看一眼标准答案，token
+级的蒸馏信号就会在“等等，我想想”这类分叉点上反号，把 student
+教得不敢再犹豫，长预算下的收益被整个抹掉。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="大模型后训练" scheme="https://fesianxu.github.io/categories/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
+    
+    
+    <category term="在线蒸馏" scheme="https://fesianxu.github.io/tags/%E5%9C%A8%E7%BA%BF%E8%92%B8%E9%A6%8F/"/>
+    
+    <category term="自蒸馏" scheme="https://fesianxu.github.io/tags/%E8%87%AA%E8%92%B8%E9%A6%8F/"/>
+    
+    <category term="特权信息" scheme="https://fesianxu.github.io/tags/%E7%89%B9%E6%9D%83%E4%BF%A1%E6%81%AF/"/>
+    
+    <category term="测试时扩展" scheme="https://fesianxu.github.io/tags/%E6%B5%8B%E8%AF%95%E6%97%B6%E6%89%A9%E5%B1%95/"/>
+    
+    <category term="推理" scheme="https://fesianxu.github.io/tags/%E6%8E%A8%E7%90%86/"/>
     
   </entry>
   
@@ -162,9 +287,9 @@ KL；Qwen3-30B-A3B 上，MOPD 把学生到教师的差距平均补上了 93.7%�
     
     <category term="在线蒸馏" scheme="https://fesianxu.github.io/tags/%E5%9C%A8%E7%BA%BF%E8%92%B8%E9%A6%8F/"/>
     
-    <category term="多教师蒸馏" scheme="https://fesianxu.github.io/tags/%E5%A4%9A%E6%95%99%E5%B8%88%E8%92%B8%E9%A6%8F/"/>
-    
     <category term="后训练" scheme="https://fesianxu.github.io/tags/%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
+    
+    <category term="多教师蒸馏" scheme="https://fesianxu.github.io/tags/%E5%A4%9A%E6%95%99%E5%B8%88%E8%92%B8%E9%A6%8F/"/>
     
     <category term="能力整合" scheme="https://fesianxu.github.io/tags/%E8%83%BD%E5%8A%9B%E6%95%B4%E5%90%88/"/>
     
@@ -193,11 +318,11 @@ teacher
     
     <category term="在线蒸馏" scheme="https://fesianxu.github.io/tags/%E5%9C%A8%E7%BA%BF%E8%92%B8%E9%A6%8F/"/>
     
-    <category term="后训练" scheme="https://fesianxu.github.io/tags/%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
-    
     <category term="知识蒸馏" scheme="https://fesianxu.github.io/tags/%E7%9F%A5%E8%AF%86%E8%92%B8%E9%A6%8F/"/>
     
     <category term="token 级奖励" scheme="https://fesianxu.github.io/tags/token-%E7%BA%A7%E5%A5%96%E5%8A%B1/"/>
+    
+    <category term="后训练" scheme="https://fesianxu.github.io/tags/%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
     
   </entry>
   
@@ -382,13 +507,13 @@ SFT，强化学习能生成更强且更为精确定位的视觉表示，从而�
     <category term="大模型后训练" scheme="https://fesianxu.github.io/categories/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
     
     
+    <category term="PPO" scheme="https://fesianxu.github.io/tags/PPO/"/>
+    
     <category term="大模型后训练" scheme="https://fesianxu.github.io/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
     
     <category term="偏好对齐" scheme="https://fesianxu.github.io/tags/%E5%81%8F%E5%A5%BD%E5%AF%B9%E9%BD%90/"/>
     
     <category term="DPO" scheme="https://fesianxu.github.io/tags/DPO/"/>
-    
-    <category term="PPO" scheme="https://fesianxu.github.io/tags/PPO/"/>
     
     <category term="大模型中的RL方法" scheme="https://fesianxu.github.io/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%AD%E7%9A%84RL%E6%96%B9%E6%B3%95/"/>
     
@@ -464,103 +589,6 @@ SFT，强化学习能生成更强且更为精确定位的视觉表示，从而�
     <category term="测试时尺度扩展" scheme="https://fesianxu.github.io/tags/%E6%B5%8B%E8%AF%95%E6%97%B6%E5%B0%BA%E5%BA%A6%E6%89%A9%E5%B1%95/"/>
     
     <category term="Scaling Laws" scheme="https://fesianxu.github.io/tags/Scaling-Laws/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>世界多胞体与世界模型</title>
-    <link href="https://fesianxu.github.io/2025/02/09/world-model-polytope/"/>
-    <id>https://fesianxu.github.io/2025/02/09/world-model-polytope/</id>
-    <published>2025-02-09T14:51:58.000Z</published>
-    <updated>2026-11-27T14:49:08.279Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;本文记一下我的一个胡思乱想，也不知道有没有现有的论文去研究这个东西，有空我去看看...&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="世界模型" scheme="https://fesianxu.github.io/categories/%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B/"/>
-    
-    
-    <category term="世界模型" scheme="https://fesianxu.github.io/tags/%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B/"/>
-    
-    <category term="世界多胞体" scheme="https://fesianxu.github.io/tags/%E4%B8%96%E7%95%8C%E5%A4%9A%E8%83%9E%E4%BD%93/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>从一个例子开始，理解互联网岗位分工</title>
-    <link href="https://fesianxu.github.io/2025/02/09/internet-work-20250209/"/>
-    <id>https://fesianxu.github.io/2025/02/09/internet-work-20250209/</id>
-    <published>2025-02-09T14:47:38.000Z</published>
-    <updated>2026-11-27T14:49:07.498Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;你我皆牛马，活在网中间~&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="互联网趣闻" scheme="https://fesianxu.github.io/categories/%E4%BA%92%E8%81%94%E7%BD%91%E8%B6%A3%E9%97%BB/"/>
-    
-    
-    <category term="互联网工作" scheme="https://fesianxu.github.io/tags/%E4%BA%92%E8%81%94%E7%BD%91%E5%B7%A5%E4%BD%9C/"/>
-    
-    <category term="大厂" scheme="https://fesianxu.github.io/tags/%E5%A4%A7%E5%8E%82/"/>
-    
-    <category term="岗位分工" scheme="https://fesianxu.github.io/tags/%E5%B2%97%E4%BD%8D%E5%88%86%E5%B7%A5/"/>
-    
-    <category term="产品设计" scheme="https://fesianxu.github.io/tags/%E4%BA%A7%E5%93%81%E8%AE%BE%E8%AE%A1/"/>
-    
-    <category term="见闻录" scheme="https://fesianxu.github.io/tags/%E8%A7%81%E9%97%BB%E5%BD%95/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>奖励模型中的尺度扩展定律和奖励劫持</title>
-    <link href="https://fesianxu.github.io/2025/02/09/scaling-law-in-reward-model-20250209/"/>
-    <id>https://fesianxu.github.io/2025/02/09/scaling-law-in-reward-model-20250209/</id>
-    <published>2025-02-09T01:18:49.000Z</published>
-    <updated>2026-11-27T14:49:07.654Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;奖励模型（Reward Model）中的尺度扩展规律（Scaling
-Laws），也即是通过扩展奖励模型的模型大小、数据量等去提升奖励模型的能力...&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="大模型后训练" scheme="https://fesianxu.github.io/categories/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%90%8E%E8%AE%AD%E7%BB%83/"/>
-    
-    
-    <category term="大模型" scheme="https://fesianxu.github.io/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B/"/>
-    
-    <category term="偏好对齐" scheme="https://fesianxu.github.io/tags/%E5%81%8F%E5%A5%BD%E5%AF%B9%E9%BD%90/"/>
-    
-    <category term="奖励模型" scheme="https://fesianxu.github.io/tags/%E5%A5%96%E5%8A%B1%E6%A8%A1%E5%9E%8B/"/>
-    
-    <category term="奖励劫持" scheme="https://fesianxu.github.io/tags/%E5%A5%96%E5%8A%B1%E5%8A%AB%E6%8C%81/"/>
-    
-    <category term="尺度扩展定律" scheme="https://fesianxu.github.io/tags/%E5%B0%BA%E5%BA%A6%E6%89%A9%E5%B1%95%E5%AE%9A%E5%BE%8B/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>MeCO——给预训练数据增加源信息,就能减少33%的训练量并且提升效果</title>
-    <link href="https://fesianxu.github.io/2025/01/11/MeCo-20250111/"/>
-    <id>https://fesianxu.github.io/2025/01/11/MeCo-20250111/</id>
-    <published>2025-01-11T03:21:32.000Z</published>
-    <updated>2026-11-27T14:49:06.888Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;最近看到一篇预训练的文章，只在每条预训练数据的前面加上一个源信息（即是该信息的URL信息），就能加速训练（+33%）并且提升下游任务的效果...&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="大模型预训练" scheme="https://fesianxu.github.io/categories/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%A2%84%E8%AE%AD%E7%BB%83/"/>
-    
-    
-    <category term="大模型预训练" scheme="https://fesianxu.github.io/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%A2%84%E8%AE%AD%E7%BB%83/"/>
-    
-    <category term="源信息" scheme="https://fesianxu.github.io/tags/%E6%BA%90%E4%BF%A1%E6%81%AF/"/>
     
   </entry>
   
